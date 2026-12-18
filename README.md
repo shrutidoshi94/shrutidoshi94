@@ -29,4 +29,4 @@
 
 ![My GitHub contribution snake](https://raw.githubusercontent.com/shrutidoshi94/shrutidoshi94/output/github-contribution-grid-snake.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shrutidoshi94/)
+[![Connect with me on LinkedIn](https://img.shields.io/badge/Connect%20with%20me%20on%20LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shrutidoshi94/)
